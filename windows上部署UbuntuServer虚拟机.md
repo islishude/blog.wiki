@@ -19,7 +19,7 @@
 cd /etc/apt/
 sudo vim source.list  
 ```
-我们把所有的us换成cn就好了。
+我们把所有的us换成cn就好了。  
 4. 安装ssh服务
 这里是个大坑，因为我学linux的时候死活在宿主机上用xshell连接不上虚拟机。原因现在看来很简单，就是server没有安装ssh服务，所以我们用xshell连接虚拟机的22端口的时候是被拒绝。
 ```
