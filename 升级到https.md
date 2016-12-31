@@ -2,6 +2,7 @@
 ```
 sudo apt-get install certbot
 ```  
+
 2. 第一步配置nginx  
 这里在80端口配置以下就可以了
 ```
