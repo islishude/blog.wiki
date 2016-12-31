@@ -1,7 +1,7 @@
 1. 安装certbot
 ```
 sudo apt-get install certbot
-```
+```  
 2. 第一步配置nginx  
 这里在80端口配置以下就可以了
 ```
@@ -14,11 +14,11 @@ sudo apt-get install certbot
                 return 404;
         }
 ```
-记得重启服务`sudo service nginx restart`      
+记得重启服务`sudo service nginx restart`        
 3. 开始获取证书
 ```
 letsencrypt certonly --webroot -w /usr/share/nginx/html/ -d wukonghr.com
-```
+```  
 4. 第二步配置nginx
 在配置文件中最下面有个`#https server{}`
 ```
@@ -53,7 +53,7 @@ server {
         }
 }
 ```
-记得重启服务`sudo service nginx restart`  
+记得重启服务`sudo service nginx restart`    
 5. 使得80端口跳转到433端口  
 ```
 index index.html index.php index.htm;
