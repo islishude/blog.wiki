@@ -14,7 +14,7 @@ sudo apt-get install certbot
                 return 404;
         }
 ```
-记得重启服务`sudo service nginx restart`    
+记得重启服务`sudo service nginx restart`      
 3. 开始获取证书
 ```
 letsencrypt certonly --webroot -w /usr/share/nginx/html/ -d wukonghr.com
