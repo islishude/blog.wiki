@@ -53,7 +53,7 @@ server {
         }
 }
 ```
-记得重启服务`sudo service nginx restart`
+记得重启服务`sudo service nginx restart`  
 4. 使得80端口跳转到433端口  
 ```
 index index.html index.php index.htm;
