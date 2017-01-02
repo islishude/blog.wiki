@@ -2,13 +2,13 @@ sudo apt-get update
 sudo apt-get install -y language-pack-en-base
 //解决语言问题冲突
 
-locale-gen en_US.UTF-8
-export LANG=en_US.UTF-8
-export LC_ALL=en_US.UTF-8
+locale-gen en_US.UTF-8  
+export LANG=en_US.UTF-8  
+export LC_ALL=en_US.UTF-8  
 
 sudo apt-get install git vim -y
 
-sudo apt-get isntall php -y
+sudo apt-get isntall php -y  
 php -v
 
 sudo apt-get install php7.0-mysql php7.0-fpm php7.0-curl php7.0-xml php7.0-mcrypt php7.0-json php7.0-gd php7.0-mbstring -y
