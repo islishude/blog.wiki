@@ -20,13 +20,13 @@ create database wukonghr default charset utf8mb4 collate utf8mb4_unicode_ci
 sudo mysql_upgrade -u root -p
 service mysql restart
 
-sudo apt-get install nginx -y
+sudo apt-get install nginx -y  
 nginx -v
 
-sudo vim /etc/php/7.0/fpm/pool.d/www.conf
+sudo vim /etc/php/7.0/fpm/pool.d/www.conf  
 listen = /var/run/php/php7.0-fpm.sock
 
-sudo vim /etc/php/7.0/fpm/php.ini
+sudo vim /etc/php/7.0/fpm/php.ini  
 /cgi.fix_pathinfo=1 改为0
 ```
 sudo vim /etc/nginx/sites-available/default
@@ -73,12 +73,13 @@ gzip_comp_level 5;
 gzip_min_length 256;
 gzip_buffers 16 8k;
 gzip_http_version 1.1;
-gzip_types text/plain text/css application/json application/x-javascript text/xml application/xml application/xml+rss text/javascript;
+gzip_types text/plain text/css application/json application/x-javascript
+text/xml application/xml application/xml+rss text/javascript;
 ```
 //为访问网站用户赋权
-sudo chown -R www-data:www-data /var/www/wukonghr
+sudo chown -R www-data:www-data /var/www/wukonghr  
 //为storage赋予写权限
-sudo chmod -R 775 /var/www/wukonghr/storage
+sudo chmod -R 775 /var/www/wukonghr/storage  
 
 
 sudo service nginx restart
