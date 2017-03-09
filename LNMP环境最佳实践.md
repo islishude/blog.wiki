@@ -1,3 +1,5 @@
+**laravel+Ubuntu+mysql+nginx最佳实践**
+
 //update software source  
 `sudo apt-get update`
 
@@ -43,7 +45,8 @@
 `sudo vim /etc/php/7.0/fpm/pool.d/www.conf  `
 `listen = /var/run/php/php7.0-fpm.sock`
 
-`sudo vim /etc/php/7.0/fpm/php.ini`
+`sudo vim /etc/php/7.0/fpm/php.ini` 
+
 `/cgi.fix_pathinfo = 0`  
 
 //configure nginx  
@@ -53,10 +56,10 @@ server {
         listen 80 default_server;
         listen [::]:80 default_server ipv6only=on;
 
-        root /var/www/wukonghr/public;
+        root YOUR-PROJECT-DIR;
         index index.html index.php index.htm;
 
-        server_name 120.27.93.234;
+        server_name YOUR DOMAIN OR IP;
 
         location / {
                 try_files $uri $uri/ /index.php?$query_string;
