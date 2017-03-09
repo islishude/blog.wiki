@@ -2,9 +2,12 @@
 `sudo apt-get update`
 
 //解决语言问题冲突  
-`sudo apt-get install -y language-pack-en-base`
+`sudo apt-get install -y language-pack-en-base` 
+
 `locale-gen en_US.UTF-8  `
+
 `export LANG=en_US.UTF-8 ` 
+ 
 `export LC_ALL=en_US.UTF-8  `
 
 //安装Git和Vim  
