@@ -2,6 +2,7 @@
 ```
 sudo apt-get install certbot
 ```  
+下面的教程根据Ubuntu16.04 nginx+php 的配置，你可以在certbot上找到你的系统需要的配置，但是基本差不多。
 
 ## 第一步配置nginx  
 这里在80端口配置以下就可以了
@@ -25,15 +26,17 @@ letsencrypt certonly --webroot -w /usr/share/nginx/html/ -d wukonghr.com
 ```
 server {
        listen 443;
+       #需要多个域名配置的话下面只需要保留一个
        listen [::]:443 ssl ipv6only=on;
-       server_name your-project-name.com;//
+       #server name
+       server_name your-project-name.com;
 
-       root /var/www/wukonghr/public;
+       root your-project-dir;
        index index.html index.htm index.php;
 
        ssl on;
-       ssl_certificate /etc/letsencrypt/live/wukonghr.com/fullchain.pem;
-       ssl_certificate_key /etc/letsencrypt/live/wukonghr.com/privkey.pem;
+       ssl_certificate /etc/letsencrypt/live/your-domain/fullchain.pem;
+       ssl_certificate_key /etc/letsencrypt/live/your-domain/privkey.pem;
 
        ssl_session_timeout 5m;
 
